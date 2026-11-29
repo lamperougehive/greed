@@ -2716,5 +2716,37 @@
       "ORBIO / USDG 0.8%",
       "mihao / WETH"
     ]
+  },
+  {
+    "date": "2026-11-29T14:52:01.157Z",
+    "indice": 62,
+    "flux": 65,
+    "tendance": 52,
+    "largeur": 74,
+    "momentum": 57,
+    "poolsUnivers": 19,
+    "poolsFlux": 19,
+    "couverture": 100,
+    "univers": [
+      "PONS / USDG 0.3%",
+      "MoonBoy / WETH",
+      "CASHCAT / WETH 0.3%",
+      "HEY / WETH",
+      "PONS / WETH 1%",
+      "SI / WETH",
+      "ORBIO / USDG 0.8%",
+      "TEXEL / USDG 1.5%",
+      "AI / NVDA",
+      "FOBO / WETH",
+      "CASHCAT / WETH 1%",
+      "HOOKR / WETH 0.25%",
+      "PONS / USDG 0.3%",
+      "UPOCH / WETH",
+      "Artcoin / WETH 1%",
+      "TIBBIR / WETH 0.3%",
+      "PONS / USDG",
+      "PRIORS / USDG 1%",
+      "OAK / WETH"
+    ]
   }
 ]
