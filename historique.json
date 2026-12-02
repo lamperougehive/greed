@@ -2781,5 +2781,37 @@
       "UP / WETH 1%",
       "PRIORS / USDG 1%"
     ]
+  },
+  {
+    "date": "2026-12-02T00:50:57.154Z",
+    "indice": 38,
+    "flux": 38,
+    "tendance": 45,
+    "largeur": 32,
+    "momentum": 37,
+    "poolsUnivers": 19,
+    "poolsFlux": 19,
+    "couverture": 100,
+    "univers": [
+      "SC / WETH",
+      "SI / WETH",
+      "Pois / WETH",
+      "CASHCAT / WETH 0.3%",
+      "PONS / USDG 0.3%",
+      "DELTA / WETH 1%",
+      "ARROW / WETH",
+      "CASHCAT / WETH 1%",
+      "HOOKR / WETH 0.25%",
+      "RAETO / WETH",
+      "AI / NVDA",
+      "PONS / WETH 1%",
+      "ANT / USDG 0.05%",
+      "TEXEL / WETH",
+      "TIBBIR / WETH 0.3%",
+      "FOBO / WETH",
+      "RAM / TTEQ",
+      "HEY / WETH",
+      "ORBIO / USDG 0.8%"
+    ]
   }
 ]
