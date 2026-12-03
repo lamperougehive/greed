@@ -2813,5 +2813,38 @@
       "HEY / WETH",
       "ORBIO / USDG 0.8%"
     ]
+  },
+  {
+    "date": "2026-12-03T06:01:10.989Z",
+    "indice": 32,
+    "flux": 36,
+    "tendance": 0,
+    "largeur": 45,
+    "momentum": 46,
+    "poolsUnivers": 20,
+    "poolsFlux": 20,
+    "couverture": 100,
+    "univers": [
+      "CASHCAT / WETH 0.3%",
+      "PONS / USDG 0.3%",
+      "CASHCAT / WETH 1%",
+      "HOOKR / WETH 0.25%",
+      "WARREN / WETH 1%",
+      "YIELD / WETH",
+      "MEME / amc",
+      "FOBO / WETH",
+      "DELTA / WETH 1%",
+      "PONS / WETH 0.3%",
+      "AI / NVDA",
+      "FLASET / WETH",
+      "PONS / WETH 1%",
+      "PONS / USDG",
+      "ARROW / WETH",
+      "UP / WETH 1%",
+      "ANT / USDG 0.05%",
+      "TIBBIR / WETH 0.3%",
+      "JUGGERNAUT / WETH 1%",
+      "OAK / WETH"
+    ]
   }
 ]
