@@ -2846,5 +2846,37 @@
       "JUGGERNAUT / WETH 1%",
       "OAK / WETH"
     ]
+  },
+  {
+    "date": "2026-12-04T06:41:56.997Z",
+    "indice": 35,
+    "flux": 41,
+    "tendance": 44,
+    "largeur": 16,
+    "momentum": 41,
+    "poolsUnivers": 19,
+    "poolsFlux": 19,
+    "couverture": 100,
+    "univers": [
+      "MRV / WETH",
+      "CASHCAT / WETH 0.3%",
+      "PONS / USDG 0.3%",
+      "HOOKR / WETH 0.25%",
+      "CASHCAT / WETH 1%",
+      "ORBIO / USDG 0.8%",
+      "TIBBIR / WETH 0.3%",
+      "FOBO / WETH",
+      "PQC / WETH 0.3%",
+      "PONS / WETH 1%",
+      "ARROW / WETH",
+      "PRIORS / USDG 1%",
+      "DELTA / WETH 1%",
+      "PONS / USDG 0.288%",
+      "ANT / USDG 0.05%",
+      "PONS / USDG 0.3%",
+      "FRONG / WETH 0.25%",
+      "AI / NVDA",
+      "PONS / WETH 0.3%"
+    ]
   }
 ]
