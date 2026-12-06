@@ -2911,5 +2911,37 @@
       "cbBTC / WETH 0.05%",
       "RYFT / WETH"
     ]
+  },
+  {
+    "date": "2026-12-06T14:59:30.056Z",
+    "indice": 70,
+    "flux": 47,
+    "tendance": 56,
+    "largeur": 95,
+    "momentum": 84,
+    "poolsUnivers": 19,
+    "poolsFlux": 19,
+    "couverture": 100,
+    "univers": [
+      "P=NIS / WETH",
+      "MRV / WETH",
+      "CASHCAT / WETH 0.3%",
+      "HOOKR / WETH 0.25%",
+      "OFFROUTER / WETH",
+      "PONS / USDG 0.3%",
+      "WALLET / WETH 1%",
+      "TIBBIR / WETH 0.3%",
+      "TEXEL / WETH",
+      "PONS / WETH 1%",
+      "CASHCAT / WETH 1%",
+      "SS / WETH",
+      "PONS / WETH 0.3%",
+      "FOBO / WETH",
+      "cbBTC / USDG 0.05%",
+      "AI / NVDA",
+      "DELTA / WETH 1%",
+      "PONS / WETH 1%",
+      "PONS / USDG 0.288%"
+    ]
   }
 ]
