@@ -2943,5 +2943,38 @@
       "PONS / WETH 1%",
       "PONS / USDG 0.288%"
     ]
+  },
+  {
+    "date": "2026-12-07T18:02:12.530Z",
+    "indice": 56,
+    "flux": 50,
+    "tendance": 50,
+    "largeur": 65,
+    "momentum": 59,
+    "poolsUnivers": 20,
+    "poolsFlux": 20,
+    "couverture": 100,
+    "univers": [
+      "CASHCAT / WETH 0.3%",
+      "MRV / WETH",
+      "MEME / WETH",
+      "SI / WETH",
+      "MEME / amc",
+      "PONS / USDG 0.3%",
+      "SANTA / WETH",
+      "HOOKR / WETH 0.25%",
+      "DELTA / WETH 1%",
+      "WALLET / WETH 1%",
+      "CASHCAT / WETH 1%",
+      "PONS / USDG 0.3%",
+      "PONS / WETH 0.3%",
+      "TIBBIR / WETH 0.3%",
+      "PONS / WETH 1%",
+      "ORBIO / USDG 0.8%",
+      "cbBTC / USDG 0.05%",
+      "OFFROUTER / WETH",
+      "PONS / USDG",
+      "PONS / WETH 1%"
+    ]
   }
 ]
