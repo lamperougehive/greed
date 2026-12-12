@@ -3108,5 +3108,38 @@
       "MEME / amc",
       "FOBO / WETH"
     ]
+  },
+  {
+    "date": "2026-12-12T21:24:09.239Z",
+    "indice": 65,
+    "flux": 51,
+    "tendance": 50,
+    "largeur": 80,
+    "momentum": 80,
+    "poolsUnivers": 20,
+    "poolsFlux": 20,
+    "couverture": 100,
+    "univers": [
+      "MRV / WETH",
+      "CASHCAT / WETH 0.3%",
+      "PONS / WETH 0.3%",
+      "BONER / HIMS",
+      "CALYPSO / WETH 0.01%",
+      "PONS / WETH 1%",
+      "DELTA / WETH 1%",
+      "CLAWDE / ANT",
+      "KOMP / WETH",
+      "OFFROUTER / WETH",
+      "HOOKR / WETH 0.25%",
+      "PONS / USDG 0.3%",
+      "PONS / USDG 0.3%",
+      "CASHCAT / WETH 1%",
+      "CHUMP / WETH 1%",
+      "WALLET / WETH 1%",
+      "TIBBIR / WETH 0.3%",
+      "SHRUB / WETH",
+      "PONS / WETH 1%",
+      "AI / NVDA"
+    ]
   }
 ]
