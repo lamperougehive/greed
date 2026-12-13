@@ -3141,5 +3141,37 @@
       "PONS / WETH 1%",
       "AI / NVDA"
     ]
+  },
+  {
+    "date": "2026-12-13T20:43:58.221Z",
+    "indice": 51,
+    "flux": 54,
+    "tendance": 48,
+    "largeur": 53,
+    "momentum": 50,
+    "poolsUnivers": 19,
+    "poolsFlux": 19,
+    "couverture": 100,
+    "univers": [
+      "PONS / WETH 0.3%",
+      "MRV / WETH",
+      "CLAWDE / ANT",
+      "OFFROUTER / WETH",
+      "CASHCAT / WETH 0.3%",
+      "BONER / HIMS",
+      "PONS / USDG 0.3%",
+      "PONS / WETH 1%",
+      "HOOKR / WETH 0.25%",
+      "PONS / WETH 1%",
+      "NET / USDG 0.9%",
+      "AI / NVDA",
+      "TIBBIR / WETH 0.3%",
+      "SI / WETH",
+      "PONS / USDG 0.3%",
+      "CASHCAT / WETH 1%",
+      "DELTA / WETH 1%",
+      "MEME / amc",
+      "KOMP / WETH"
+    ]
   }
 ]
