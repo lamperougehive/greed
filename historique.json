@@ -3239,5 +3239,38 @@
       "YIELD / WETH",
       "AI / PONS 0.3%"
     ]
+  },
+  {
+    "date": "2026-12-16T16:34:30.849Z",
+    "indice": 40,
+    "flux": 46,
+    "tendance": 49,
+    "largeur": 20,
+    "momentum": 45,
+    "poolsUnivers": 20,
+    "poolsFlux": 20,
+    "couverture": 100,
+    "univers": [
+      "CHUMP / WETH 1%",
+      "CASHCAT / WETH 0.3%",
+      "PONS / WETH 1%",
+      "PONS / USDG 0.3%",
+      "TIBBIR / WETH 0.3%",
+      "PONS / WETH 1%",
+      "CLAWDE / ANT",
+      "ANT / USDG 0.05%",
+      "HOOKR / WETH 0.25%",
+      "DELTA / WETH 1%",
+      "PONS / WETH 0.3%",
+      "VVET / WETH",
+      "Pnut / USDG",
+      "NET / USDG 0.9%",
+      "CLAWDE / USDG 1%",
+      "WALLET / WETH 1%",
+      "MEME / amc",
+      "KOMP / WETH",
+      "PONS / USDG 0.288%",
+      "NANA / WETH"
+    ]
   }
 ]
