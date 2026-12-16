@@ -3206,5 +3206,38 @@
       "UNIHOOD / WETH",
       "WALLET / WETH 1%"
     ]
+  },
+  {
+    "date": "2026-12-16T01:50:12.372Z",
+    "indice": 56,
+    "flux": 57,
+    "tendance": 46,
+    "largeur": 65,
+    "momentum": 56,
+    "poolsUnivers": 20,
+    "poolsFlux": 20,
+    "couverture": 100,
+    "univers": [
+      "CHUMP / WETH 1%",
+      "CASHCAT / WETH 0.3%",
+      "TIBBIR / WETH 0.3%",
+      "PONS / WETH 1%",
+      "PONS / USDG 0.3%",
+      "NANA / WETH",
+      "CLAWDE / ANT",
+      "PONS / WETH 1%",
+      "PONS / WETH 0.3%",
+      "KOMP / WETH",
+      "DELTA / WETH 1%",
+      "HOOKR / WETH 0.25%",
+      "ANT / USDG 0.05%",
+      "NET / USDG",
+      "NET / USDG 0.9%",
+      "WALLET / WETH 1%",
+      "PRISM / WETH",
+      "JUGGERNAUT / WETH 1%",
+      "YIELD / WETH",
+      "AI / PONS 0.3%"
+    ]
   }
 ]
