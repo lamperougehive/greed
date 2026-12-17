@@ -3272,5 +3272,38 @@
       "PONS / USDG 0.288%",
       "NANA / WETH"
     ]
+  },
+  {
+    "date": "2026-12-17T12:12:08.561Z",
+    "indice": 58,
+    "flux": 65,
+    "tendance": 52,
+    "largeur": 60,
+    "momentum": 54,
+    "poolsUnivers": 20,
+    "poolsFlux": 20,
+    "couverture": 100,
+    "univers": [
+      "CASHCAT / WETH 0.3%",
+      "CHUMP / WETH 1%",
+      "PONS / WETH 1%",
+      "PONS / USDG 0.3%",
+      "RAETO / USDG 5%",
+      "TIBBIR / WETH 0.3%",
+      "RAETO / WETH",
+      "PONS / WETH 1%",
+      "AI / NVDA",
+      "ANT / USDG 0.05%",
+      "WALLET / WETH 1%",
+      "HOOKR / WETH 0.25%",
+      "PONS / WETH 0.3%",
+      "CLAWDE / ANT",
+      "DELTA / WETH 1%",
+      "GH0ST / WETH",
+      "MEME / amc",
+      "AI / PONS 0.3%",
+      "CLAWDE / USDG 1%",
+      "CASHCAT / WETH 1%"
+    ]
   }
 ]
