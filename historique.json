@@ -3337,5 +3337,37 @@
       "BONER / WETH 1%",
       "BONER / HIMS"
     ]
+  },
+  {
+    "date": "2026-12-19T11:19:55.224Z",
+    "indice": 63,
+    "flux": 50,
+    "tendance": 47,
+    "largeur": 89,
+    "momentum": 66,
+    "poolsUnivers": 19,
+    "poolsFlux": 19,
+    "couverture": 100,
+    "univers": [
+      "AI / NVDA",
+      "CASHCAT / WETH 0.3%",
+      "CHUMP / WETH 1%",
+      "PIPEDOG / WETH 1%",
+      "JUGGERNAUT / WETH 1%",
+      "PONS / WETH 1%",
+      "SANTABALL / WETH",
+      "PONS / WETH 1%",
+      "PONS / WETH 0.3%",
+      "ANT / USDG 0.05%",
+      "Pnut / SPCX",
+      "AI / PONS 0.3%",
+      "CLAWDE / ANT",
+      "HOOKR / WETH 0.25%",
+      "TIBBIR / WETH 0.3%",
+      "PONS / USDG 0.3%",
+      "cbBTC / WETH 0.05%",
+      "PONS / USDG",
+      "WALLET / WETH 1%"
+    ]
   }
 ]
