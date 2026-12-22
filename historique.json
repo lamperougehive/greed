@@ -3435,5 +3435,37 @@
       "CLAWDE / ANT",
       "Pnut / SPCX"
     ]
+  },
+  {
+    "date": "2026-12-22T13:18:01.277Z",
+    "indice": 37,
+    "flux": 45,
+    "tendance": 40,
+    "largeur": 26,
+    "momentum": 37,
+    "poolsUnivers": 19,
+    "poolsFlux": 19,
+    "couverture": 100,
+    "univers": [
+      "CSM / WETH 1%",
+      "PONS / WETH 1%",
+      "CHUMP / WETH 1%",
+      "CASHCAT / WETH 0.3%",
+      "AI / NVDA",
+      "PONS / USDG 0.288%",
+      "PONS / WETH 1%",
+      "TIBBIR / WETH 0.3%",
+      "PONS / WETH 0.3%",
+      "WALLET / WETH 1%",
+      "PONS / USDG 0.3%",
+      "ANT / USDG 0.05%",
+      "KOMP / WETH",
+      "cbBTC / WETH 0.05%",
+      "CLAWDE / ANT",
+      "JUGGERNAUT / WETH 1%",
+      "ND4 / WETH",
+      "DELTA / WETH 1%",
+      "CASHCAT / WETH 1%"
+    ]
   }
 ]
