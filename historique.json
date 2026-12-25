@@ -3532,5 +3532,37 @@
       "PONS / USDG 0.288%",
       "PONS / USDG 0.3%"
     ]
+  },
+  {
+    "date": "2026-12-25T12:55:58.612Z",
+    "indice": 39,
+    "flux": 33,
+    "tendance": 39,
+    "largeur": 37,
+    "momentum": 49,
+    "poolsUnivers": 19,
+    "poolsFlux": 19,
+    "couverture": 100,
+    "univers": [
+      "HOOKR / WETH 0.25%",
+      "PONS / USDG 0.288%",
+      "PONS / WETH 1%",
+      "PARICHKA / USDG",
+      "CASHCAT / WETH 0.3%",
+      "WALLET / WETH 1%",
+      "PONS / USDG 0.3%",
+      "PONS / WETH 1%",
+      "Pnut / SPCX",
+      "ORBIO / USDG 0.8%",
+      "ANT / USDG 0.05%",
+      "RYFT / WETH",
+      "TIBBIR / WETH 0.3%",
+      "AI / NVDA",
+      "PONS / USDG",
+      "PONS / WETH 0.3%",
+      "PONS / WETH 0.037%",
+      "DELTA / WETH 1%",
+      "CHUMP / WETH 1%"
+    ]
   }
 ]
