@@ -3564,5 +3564,37 @@
       "DELTA / WETH 1%",
       "CHUMP / WETH 1%"
     ]
+  },
+  {
+    "date": "2026-12-26T12:14:19.565Z",
+    "indice": 32,
+    "flux": 31,
+    "tendance": 42,
+    "largeur": 21,
+    "momentum": 35,
+    "poolsUnivers": 19,
+    "poolsFlux": 19,
+    "couverture": 100,
+    "univers": [
+      "CASHCAT / WETH 0.414%",
+      "PONS / WETH 1%",
+      "HOOKR / WETH 0.25%",
+      "Pnut / SPCX",
+      "PONS / USDG 0.3%",
+      "CASHCAT / WETH 0.3%",
+      "CHUMP / WETH 1%",
+      "AI / NVDA",
+      "PONS / WETH 1%",
+      "WALLET / WETH 1%",
+      "RYFT / WETH",
+      "PONS / WETH 0.3%",
+      "PONS / USDG 0.288%",
+      "Fly / NVDA",
+      "PONS / USDG 0.3%",
+      "ORBIO / USDG 0.8%",
+      "CLAWDE / ANT",
+      "cbBTC / USDG 0.05%",
+      "CHONK / WETH"
+    ]
   }
 ]
