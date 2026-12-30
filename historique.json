@@ -3693,5 +3693,38 @@
       "JUGGERNAUT / WETH 1%",
       "PONS / WETH 0.3%"
     ]
+  },
+  {
+    "date": "2026-12-30T13:31:07.078Z",
+    "indice": 52,
+    "flux": 49,
+    "tendance": 49,
+    "largeur": 60,
+    "momentum": 52,
+    "poolsUnivers": 20,
+    "poolsFlux": 20,
+    "couverture": 100,
+    "univers": [
+      "WALLET / WETH 1%",
+      "TAO / WETH 1%",
+      "CASHCAT / WETH 0.3%",
+      "musebook / META",
+      "PONS / USDG 0.288%",
+      "PONS / USDG 0.3%",
+      "OFFROUTER / WETH",
+      "HOOKR / WETH 0.25%",
+      "PONS / WETH 1%",
+      "ANT / USDG 0.05%",
+      "AI / NVDA",
+      "CLAWDE / ANT",
+      "PONS / WETH 1%",
+      "musebook / WETH 1%",
+      "mimbo / WETH 0.01%",
+      "CSM / WETH 1%",
+      "PONS / WETH 0.3%",
+      "CHUMP / WETH 1%",
+      "VANISH / WETH",
+      "TIBBIR / WETH 0.3%"
+    ]
   }
 ]
