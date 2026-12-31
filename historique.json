@@ -3726,5 +3726,38 @@
       "VANISH / WETH",
       "TIBBIR / WETH 0.3%"
     ]
+  },
+  {
+    "date": "2026-12-31T13:46:14.209Z",
+    "indice": 49,
+    "flux": 46,
+    "tendance": 45,
+    "largeur": 55,
+    "momentum": 52,
+    "poolsUnivers": 20,
+    "poolsFlux": 20,
+    "couverture": 100,
+    "univers": [
+      "CASHCAT / WETH 0.3%",
+      "ORBIO / USDG 0.8%",
+      "CLAWDE / ANT",
+      "PONS / USDG 0.3%",
+      "NOVAAI / WETH",
+      "PYTHIA / WETH",
+      "PONS / WETH 1%",
+      "AI / NVDA",
+      "PONS / WETH 1%",
+      "HOOKR / WETH 0.25%",
+      "ANT / USDG 0.05%",
+      "PONS / USDG 0.288%",
+      "WALLET / WETH 1%",
+      "VANISH / WETH",
+      "Pnut / SPCX",
+      "PONS / WETH 0.04%",
+      "FRONG / WETH 0.25%",
+      "cbBTC / MSTR 0.3%",
+      "musebook / META",
+      "CHUMP / WETH 1%"
+    ]
   }
 ]
