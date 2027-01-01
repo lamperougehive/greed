@@ -3759,5 +3759,38 @@
       "musebook / META",
       "CHUMP / WETH 1%"
     ]
+  },
+  {
+    "date": "2027-01-01T14:18:11.059Z",
+    "indice": 62,
+    "flux": 65,
+    "tendance": 65,
+    "largeur": 65,
+    "momentum": 52,
+    "poolsUnivers": 20,
+    "poolsFlux": 20,
+    "couverture": 100,
+    "univers": [
+      "ORBIO / USDG 0.8%",
+      "CASHCAT / WETH 0.3%",
+      "PONS / USDG 0.3%",
+      "PONS / USDG 0.288%",
+      "HOOKR / WETH 0.25%",
+      "AI / NVDA",
+      "WALLET / WETH 1%",
+      "NANA / WETH",
+      "PONS / WETH 1%",
+      "PONS / WETH 1%",
+      "PONS / WETH 0.047%",
+      "CLAWDE / ANT",
+      "NOVAAI / WETH",
+      "CHUMP / WETH 1%",
+      "PONS / USDG 0.3%",
+      "RYFT / WETH",
+      "CHOP / WETH",
+      "VOLT / WETH",
+      "Pnut / SPCX",
+      "CASHCAT / WETH 1%"
+    ]
   }
 ]
